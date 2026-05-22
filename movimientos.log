@@ -1,0 +1,107 @@
+[21/05/2026 09:12:37] - Inicio de sesión - Usuario: admin
+[21/05/2026 09:16:41] - Inicio de sesión - Usuario: normal
+[21/05/2026 09:16:51] - Alta realizada en la tabla Visitas
+[21/05/2026 09:17:03] - Alta realizada en la tabla Organismos
+[21/05/2026 09:28:48] - Inicio de sesión - Usuario: normal
+[21/05/2026 09:28:59] - Alta realizada en la tabla Parques
+[21/05/2026 09:40:16] - Inicio de sesión - Usuario: admin
+[21/05/2026 09:40:25] - Alta realizada en la tabla Organismos
+[21/05/2026 09:40:29] - Baja realizada en la tabla Organismos
+[21/05/2026 09:41:55] - Inicio de sesión - Usuario: admin
+[21/05/2026 09:42:01] - Alta realizada en la tabla Organismos
+[21/05/2026 09:42:11] - Alta realizada en la tabla Parques
+[21/05/2026 09:42:18] - Error al realizar baja de la tabla Organismos (Registro vinculado)
+[21/05/2026 09:45:04] - Inicio de sesión - Usuario: admin
+[21/05/2026 09:45:10] - Alta realizada: INSERT INTO organismos (nombreOrganismo, descripcionOrganismo) VALUES (?, ?)
+[21/05/2026 09:51:50] [] - Inicio de sesión - Usuario: admin
+[21/05/2026 09:51:57] [] - Alta realizada en la tabla Parques
+[21/05/2026 09:55:36] [admin] - Inicio de sesión completado
+[21/05/2026 10:21:39] [admin] - Inicio de sesión completado
+[21/05/2026 10:21:46] [admin] - Error al realizar alta en tabla Organismos
+[21/05/2026 10:23:17] [admin] - Inicio de sesión completado
+[21/05/2026 10:23:23] [admin] - Alta realizada: INSERT INTO organismos (nombreOrganismo, descripcionOrganismo) VALUES (?, ?)
+[21/05/2026 10:24:43] [admin] - Inicio de sesión completado
+[21/05/2026 10:24:53] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO parques (precioEntrada, idOrganismoFK) VALUES (9.99, 7)
+[21/05/2026 10:30:47] [admin] - Inicio de sesión completado
+[21/05/2026 10:30:55] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO parques (precioEntrada, idOrganismoFK) VALUES (8.99, 1)
+[21/05/2026 10:31:00] [admin] - Alta realizada: INSERT INTO organismos (nombreOrganismo, descripcionOrganismo) VALUES (?, ?)
+[21/05/2026 10:31:12] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO visitantes (nombreVisitante, dniVisitante) VALUES ('Hugo', '12345678Q')
+[21/05/2026 10:31:13] [admin] - Alta realizada en la tabla Visitantes
+[21/05/2026 10:31:26] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO visitas (fechaVisita, idVisitanteFK, idParqueFK) VALUES ('2026-07-19', 4, 12)
+[21/05/2026 10:31:28] [admin] - Alta realizada en la tabla Visitas
+[21/05/2026 13:07:34] [admin] - Inicio de sesión completado
+[21/05/2026 13:14:20] [admin] - Inicio de sesión completado
+[21/05/2026 13:14:27] [admin] - Pdf generado de la tabla Organismos
+[21/05/2026 13:19:46] [admin] - Inicio de sesión completado
+[21/05/2026 13:19:57] [admin] - Alta realizada: INSERT INTO organismos (nombreOrganismo, descripcionOrganismo) VALUES (?, ?)
+[21/05/2026 13:20:15] [admin] - Modificación exitosa: com.mysql.cj.jdbc.ClientPreparedStatement: UPDATE organismos SET nombreOrganismo = 'organismo prueba ', descripcionOrganismo = 'gfdhjkgjh' WHERE nombreOrganismo = 'organismo prueba jajajajajaja'
+[21/05/2026 19:12:02] [admin ] - Inicio de sesión completado
+[21/05/2026 19:12:19] [admin] - Inicio de sesión completado
+[21/05/2026 19:12:46] [normal] - Inicio de sesión completado
+[21/05/2026 19:13:44] [admin] - Inicio de sesión completado
+[21/05/2026 19:13:58] [admin] - Error al realizar alta en tabla Visitantes
+[21/05/2026 19:14:07] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO visitantes (nombreVisitante, dniVisitante) VALUES ('ismael', '123456789')
+[21/05/2026 19:14:08] [admin] - Alta realizada en la tabla Visitantes
+[21/05/2026 19:14:58] [admin] - Inicio de sesión completado
+[21/05/2026 19:15:19] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO visitas (fechaVisita, idVisitanteFK, idParqueFK) VALUES ('2026-04-15', 6, 12)
+[21/05/2026 19:15:20] [admin] - Alta realizada en la tabla Visitas
+[22/05/2026 08:22:11] [admin] - Inicio de sesión completado
+[22/05/2026 08:22:20] [admin] - PDF generado de la tabla Parques
+[22/05/2026 08:22:38] [admin] - PDF generado de la tabla Visitantes
+[22/05/2026 08:22:50] [admin] - PDF generado de la tabla Visitas
+[22/05/2026 08:23:13] [admin] - Inicio de sesión completado
+[22/05/2026 08:24:09] [admin] - Inicio de sesión completado
+[22/05/2026 08:38:02] [admin] - Inicio de sesión completado
+[22/05/2026 08:38:21] [admin] - Error al realizar alta en tabla Visitas
+[22/05/2026 08:39:47] [admin] - Inicio de sesión completado
+[22/05/2026 08:40:02] [admin] - Error al realizar alta en tabla Visitas
+[22/05/2026 08:42:07] [admin] - Inicio de sesión completado
+[22/05/2026 08:42:19] [admin] - Error al realizar alta en tabla Visitas
+[22/05/2026 08:42:53] [admin] - Inicio de sesión completado
+[22/05/2026 08:43:02] [admin] - Error al realizar alta en tabla Visitas
+[22/05/2026 08:43:12] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO visitas (fechaVisita, idVisitanteFK, idParqueFK) VALUES ('2024-05-25', 1, 1)
+[22/05/2026 08:43:17] [admin] - Alta realizada en la tabla Visitas
+[22/05/2026 08:43:30] [admin] - PDF generado de la tabla Visitas
+[22/05/2026 08:44:33] [admin] - Inicio de sesión completado
+[22/05/2026 08:49:13] [admin] - Inicio de sesión completado
+[22/05/2026 08:49:33] [admin] - Error al modificar la tabla Visitas
+[22/05/2026 08:49:43] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO parques (precioEntrada, idOrganismoFK) VALUES (6.77, 1)
+[22/05/2026 08:49:58] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO visitas (fechaVisita, idVisitanteFK, idParqueFK) VALUES ('2000-12-19', 5, 14)
+[22/05/2026 08:49:59] [admin] - Alta realizada en la tabla Visitas
+[22/05/2026 08:53:49] [admin] - Inicio de sesión completado
+[22/05/2026 08:54:09] [admin] - Error al modificar la tabla Visitas
+[22/05/2026 08:54:46] [admin] - Inicio de sesión completado
+[22/05/2026 08:56:26] [admin] - Inicio de sesión completado
+[22/05/2026 08:56:55] [admin] - Error al modificar la tabla Visitas
+[22/05/2026 08:58:57] [admin] - Inicio de sesión completado
+[22/05/2026 08:59:16] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO visitas (fechaVisita, idVisitanteFK, idParqueFK) VALUES ('2019-10-19', 4, 9)
+[22/05/2026 08:59:17] [admin] - Alta realizada en la tabla Visitas
+[22/05/2026 08:59:30] [admin] - Error al modificar la tabla Visitas
+[22/05/2026 09:01:00] [admin] - Inicio de sesión completado
+[22/05/2026 09:01:12] [admin] - Modificación realizada en la tabla Visitas
+[22/05/2026 09:17:17] [admin] - Inicio de sesión completado
+[22/05/2026 09:17:27] [admin] - Excel generado de la tabla Visitantes
+[22/05/2026 09:59:29] [admin] - Inicio de sesión completado
+[22/05/2026 10:02:15] [admin] - Inicio de sesión completado
+[22/05/2026 10:03:54] [admin] - Inicio de sesión completado
+[22/05/2026 10:21:13] [admin] - Inicio de sesión completado
+[22/05/2026 10:25:41] [admin] - Inicio de sesión completado
+[22/05/2026 10:39:39] [admin] - Inicio de sesión completado
+[22/05/2026 10:55:39] [admin] - Inicio de sesión completado
+[22/05/2026 10:55:54] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO parques (precioEntrada, idOrganismoFK) VALUES (9.99, 5)
+[22/05/2026 10:57:14] [admin] - Baja realizada: com.mysql.cj.jdbc.ClientPreparedStatement: DELETE FROM parques WHERE idParque = ** NOT SPECIFIED **
+[22/05/2026 10:57:36] [admin] - Modificación realidada: com.mysql.cj.jdbc.ClientPreparedStatement: UPDATE parques SET precioEntrada = 4.55, idOrganismoFK = 11 WHERE idParque = 11
+[22/05/2026 11:17:35] [normal] - Inicio de sesión completado
+[22/05/2026 11:21:32] [admin] - Inicio de sesión completado
+[22/05/2026 11:22:16] [admin] - Alta realizada: INSERT INTO organismos (nombreOrganismo, descripcionOrganismo) VALUES (?, ?)
+[22/05/2026 11:27:05] [admin] - Alta realizada: INSERT INTO organismos (nombreOrganismo, descripcionOrganismo) VALUES (?, ?)
+[22/05/2026 11:28:02] [admin] - Error al realizar baja de la tabla Organismos (Registro vinculado)
+[22/05/2026 11:28:06] [admin] - Baja realizada: com.mysql.cj.jdbc.ClientPreparedStatement: DELETE FROM organismos WHERE nombreOrganismo = 'dsfdsfs'
+[22/05/2026 11:37:48] [admin] - Alta realizada: com.mysql.cj.jdbc.ClientPreparedStatement: INSERT INTO parques (precioEntrada, idOrganismoFK) VALUES (4.77, 9)
+[22/05/2026 11:40:14] [normal] - Inicio de sesión completado
+[22/05/2026 11:40:45] [admin] - Inicio de sesión completado
+[22/05/2026 11:43:41] [admin] - Baja realizada: com.mysql.cj.jdbc.ClientPreparedStatement: DELETE FROM visitas WHERE idVisita = ** NOT SPECIFIED **
+[22/05/2026 12:53:28] [admin] - Inicio de sesión completado
+[22/05/2026 13:06:52] [admin] - Inicio de sesión completado
+[22/05/2026 13:07:34] [admin] - Inicio de sesión completado
+[22/05/2026 13:21:34] [admin] - Inicio de sesión completado
